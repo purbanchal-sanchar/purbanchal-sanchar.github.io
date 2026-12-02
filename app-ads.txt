@@ -1,3 +1,5 @@
+ownerdomain=purbanchal-sanchar.github.io
+
 #Jenish
 google.com, pub-5080100379174067, DIRECT, f08c47fec0942fa0
 
@@ -8,3 +10,5 @@ google.com, pub-5862204979217421, DIRECT, f08c47fec0942fa0
 google.com, pub-6346788335359022, DIRECT, f08c47fec0942fa0
 
 facebook.com, 1046725371703413, DIRECT, c3e20eee3f780d68
+
+ironsrc.com, 683459, DIRECT, 79929e88b2ba73bc
